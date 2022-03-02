@@ -2,5 +2,5 @@
 
 | 标准号 | 名称 | 更新日期 | 
 | :----------- | :----------- | :----------- |
-| T-001 | [投稿标准](https://github.com/yuanfang-shidai/T/wiki/投稿标准) | 2022/2/26 |
+| T-001 | [投稿标准](https://github.com/yuanfang-shidai/T/wiki/投稿标准) | 2022/3/2 <适用于第五期及以后> |
 
